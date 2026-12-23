@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** SSRF — OWASP A10:2021
+> **Category:** SSRF — OWASP A01:2025
 >
 > **Severity:** High to Critical — cloud metadata theft, internal service access, credential exposure
 >

@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Identification and Authentication Failures — OWASP A07:2021
+> **Category:** Authentication Failures — OWASP A07:2025
 >
 > **Severity:** Low to High — missing cookie attributes directly enable session hijacking and CSRF
 >

@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Cryptographic Failures & Data Exposure — OWASP A02:2021
+> **Category:** Cryptographic Failures & Data Exposure — OWASP A04:2025
 >
 > **Severity:** High to Critical — data breach, credential theft, regulatory violations (GDPR, PCI-DSS, HIPAA)
 >

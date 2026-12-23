@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Injection — OWASP A03:2021 | Previously A1 for 10 consecutive years
+> **Category:** Injection — OWASP A05:2025 | Previously A1 for 10 consecutive years
 >
 > **Severity:** Critical (CVSS 9.8) — Full database compromise, authentication bypass, potential RCE
 >

@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Broken Access Control — OWASP A01:2021
+> **Category:** Broken Access Control — OWASP A01:2025
 >
 > **Severity:** High to Critical — direct access to other users' data, actions, and resources
 >

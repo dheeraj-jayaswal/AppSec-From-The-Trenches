@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Authentication Failures — OWASP A07:2021
+> **Category:** Authentication Failures — OWASP A07:2025
 >
 > **Severity:** High to Critical — authentication bypass, privilege escalation, full account takeover
 >

@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Injection — OWASP A03:2021
+> **Category:** Injection — OWASP A05:2025
 >
 > **Severity:** Medium to Critical — session hijacking, account takeover, credential theft, malware delivery, defacement
 >
