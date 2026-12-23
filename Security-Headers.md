@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Security Misconfiguration — OWASP A05:2021
+> **Category:** Security Misconfiguration — OWASP A02:2025
 >
 > **Severity:** Low to High — individually low, but missing headers enable and amplify other vulnerabilities
 >

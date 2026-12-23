@@ -2,7 +2,7 @@
 
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
-> **Category:** Software and Data Integrity Failures — OWASP A08:2021
+> **Category:** Software and Data Integrity Failures — OWASP A08:2025
 >
 > **Severity:** High to Critical — frequently leads to Remote Code Execution (RCE) and full server compromise
 >
