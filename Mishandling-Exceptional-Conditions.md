@@ -1,6 +1,6 @@
 # Mishandling Exceptional Conditions — Methodology Note
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** OWASP **A10:2025 Mishandling of Exceptional Conditions** · **CWE:** CWE-755 / CWE-209 / CWE-390 *(named; verify before a report)*
 >

@@ -1,6 +1,6 @@
 # Security Logging & Alerting Failures — Methodology Note
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** OWASP **A09:2025 Security Logging & Alerting Failures** · **CWE:** CWE-778 / CWE-223 *(named; verify before a report)*
 >

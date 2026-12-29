@@ -1,6 +1,6 @@
 # SQL Injection — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Injection — OWASP A05:2025 | Previously A1 for 10 consecutive years
 >
@@ -467,7 +467,7 @@ Sharpen the manual skills before relying on tools:
 
 ---
 
-## 🧭 Key Takeaways From 6+ Years of Enterprise Testing
+## 🧭 Key Takeaways From 10+ Years of Enterprise Testing
 
 **1. The obvious places are already fixed.**
 If it's a public-facing login form, the developer has probably already read the OWASP guide. Spend your time on internal APIs, admin panels, reporting modules, and integrations.
@@ -497,7 +497,7 @@ I spend as much time advising on parameterised queries and ORM patterns as I do 
 
 <div align="center">
 
-*Part of [AppSec From The Trenches](README.md) — Real notes from 6+ years of enterprise penetration testing.*
+*Part of [AppSec From The Trenches](README.md) — Real notes from 10+ years of enterprise penetration testing.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 

@@ -1,6 +1,6 @@
 # Server-Side Template Injection (SSTI) — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Injection — OWASP A05:2025 · **CWE:** CWE-1336 / CWE-94 *(named; verify before a report)*
 >
