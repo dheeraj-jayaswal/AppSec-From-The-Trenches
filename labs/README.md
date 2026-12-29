@@ -34,8 +34,9 @@ anywhere and in CI.
 | [`xxe/`](xxe/) | [XXE.md](../XXE.md) | External entity reads a server file → DOCTYPE/DTD disabled (defusedxml) |
 | [`ssti/`](ssti/) | [SSTI.md](../SSTI.md) | Input becomes template source, `{{expr}}` eval'd → input-as-escaped-data, no eval |
 | [`file-upload/`](file-upload/) | [File-Upload.md](../File-Upload.md) | Trusts client type, stores `shell.php` in webroot → allow-list + sniff + rename + no-exec |
+| [`access-control/`](access-control/) | [Access-Control.md](../Access-Control.md) | Function-level priv-esc + forced browsing → centralized deny-by-default RBAC |
 
-**✅ All 17 web vuln-class skill drills are in (17/17).**
+**✅ All 18 web vuln-class skill drills are in (18/18) — IDOR (object-level) + Access-Control (function-level) together cover A01.**
 
 *(Tool & recon pages — nmap, Burp, sqlmap, ffuf, nikto, zap,
 Directory-Enumeration, Bug-Bounty-Recon — practise against the local [`vuln-app/`](vuln-app/) target
@@ -44,7 +45,7 @@ added in Phase 2 rather than a per-tool stand-in.)*
 ## Run every offline lab at once
 
 ```bash
-bash labs/run_all.sh      # runs all offline vulnerable_* + fixed_* (34 scripts), PASS/FAIL, non-zero exit on any error
+bash labs/run_all.sh      # runs all offline vulnerable_* + fixed_* (36 scripts), PASS/FAIL, non-zero exit on any error
 ```
 
 A GitHub Actions workflow ([`.github/workflows/labs.yml`](../.github/workflows/labs.yml)) runs the same
