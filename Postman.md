@@ -73,7 +73,7 @@ Source 4 — Traffic analysis (browse app with Burp intercepting):
 Source 5 — API version discovery via ffuf:
   ffuf -u https://app.company.com/FUZZ/users \
     -w versions.txt -mc 200,401
-  
+
   versions.txt content:
     api
     api/v1

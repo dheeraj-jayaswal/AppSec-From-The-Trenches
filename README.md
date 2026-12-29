@@ -50,7 +50,7 @@ The core of this repo — how I actually run each of these tools in a real engag
 | **Injection & Vulnerability Scanning** | [SQLMap.md](SQLMap.md) · [Nikto.md](Nikto.md) · [Nuclei.md](Nuclei.md) |
 | **Network & Infrastructure** | [NMAP.md](NMAP.md) · [Nessus.md](Nessus.md) · [Metasploit.md](Metasploit.md) · [NetCat-NC.md](NetCat-NC.md) · [WireShark.md](WireShark.md) |
 | **Password & Credential Testing** | [Hydra.md](Hydra.md) · [HashCat.md](HashCat.md) · [John.md](John.md) |
-| **OSINT & Recon** | [OSINT & Recon-ng.md](OSINT%20%26%20Recon-ng.md) |
+| **OSINT & Recon** | [OSINT-Recon-ng.md](OSINT-Recon-ng.md) |
 
 ---
 

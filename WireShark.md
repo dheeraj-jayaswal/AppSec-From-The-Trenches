@@ -163,7 +163,7 @@ What to look for in SSL/TLS handshake:
 Weak cipher identification:
   Filter: ssl.handshake.ciphersuite
   Look for: RC4, DES, 3DES, NULL, EXPORT, ANON → weak ciphers
-  
+
   Or use command line:
   tshark -r capture.pcap -Y "ssl.handshake.type == 2" \
     -T fields -e ssl.handshake.ciphersuite
@@ -207,7 +207,7 @@ Capture API traffic during Burp testing session:
 For non-proxied internal API traffic (microservice to microservice):
   Filter: tcp.port == 8080 or tcp.port == 9090 or tcp.port == [API_PORT]
   Follow TCP Stream → reconstruct HTTP requests/responses
-  
+
   Findings in inter-service traffic:
   → Internal APIs called without authentication between services
   → Service credentials hardcoded in request headers

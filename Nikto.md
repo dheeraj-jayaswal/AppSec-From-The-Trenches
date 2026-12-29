@@ -185,7 +185,7 @@ The "verify in Burp" rule:
   Nikto often flags files based on patterns, not actual 200 responses
   Always confirm with: curl -I https://target.company.com/path-flagged-by-nikto
   Or: Burp Repeater → GET /path-flagged → check status code and response body
-  
+
   Nikto says /.git/config exists → Burp confirms 200 with git content → report it
   Nikto says /phpinfo.php exists → Burp returns 404 → false positive → do not report
 ```
@@ -199,7 +199,7 @@ Include in reports:
   Full Nikto command used (for reproducibility)
   HTML report as appendix
   Manually verified findings extracted and escalated to individual findings
-  
+
 Do not include in reports:
   Raw Nikto output without verification
   False positives (verify every finding)

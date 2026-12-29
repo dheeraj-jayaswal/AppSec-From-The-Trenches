@@ -18,16 +18,16 @@ Scan type decision tree for enterprise engagements:
 
   Is target internet-facing?
     Yes → -sS (SYN scan) or -sT (TCP connect — when no root)
-  
+
   Do I need service versions?
     Yes → add -sV
-  
+
   Do I need OS detection?
     Yes → add -O (requires root)
-  
+
   Is stealth important (shared prod environment)?
     Yes → reduce timing: -T2 instead of default -T3
-  
+
   Is speed important (isolated test environment)?
     Yes → increase timing: -T4, add --min-rate
 ```
@@ -225,7 +225,7 @@ grep "9200/open" nmap_scan.gnmap | awk '{print $2}'  # All Elasticsearch
 grep "6379/open" nmap_scan.gnmap | awk '{print $2}'  # All Redis
 
 # Convert XML output to CSV for reporting:
-nmap -oX scan.xml ... 
+nmap -oX scan.xml ...
 xsltproc /usr/share/nmap/nmap.xsl scan.xml -o scan.html
 
 # Import to Metasploit:
