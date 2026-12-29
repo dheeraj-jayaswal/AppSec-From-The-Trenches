@@ -21,6 +21,10 @@ anywhere and in CI.
 | [`idor/`](idor/) | [IDOR.md](../IDOR.md) | Object by id, no ownership → object-level authorization |
 | [`ssrf/`](ssrf/) | [SSRF.md](../SSRF.md) | Unvalidated server fetch → scheme/host allow-list + internal-range block |
 | [`csrf/`](csrf/) | [CSRF.md](../CSRF.md) | Cookie-only state change → synchronizer token + SameSite |
+| [`jwt-attacks/`](jwt-attacks/) | [JWT-Attacks.md](../JWT-Attacks.md) | Trusting the token `alg` (none + RS→HS confusion) → server-pinned alg + correct key |
+| [`path-traversal/`](path-traversal/) | [Path-Traversal.md](../Path-Traversal.md) | `../` escapes the docs root → `realpath` + `commonpath` confinement |
+| [`insecure-deserialization/`](insecure-deserialization/) | [Insecure-Deserialization.md](../Insecure-Deserialization.md) | `pickle.loads` on untrusted input (non-weaponized) → data-only JSON + HMAC |
+| [`broken-authentication/`](broken-authentication/) | [Broken-Authentication.md](../Broken-Authentication.md) | MD5 + sequential sessions + no lockout + fixation → salted KDF + random + lockout |
 
 *(More drills land as the rollout continues. Tool & recon pages — nmap, Burp, sqlmap, ffuf, nikto, zap,
 Directory-Enumeration, Bug-Bounty-Recon — practise against the local [`vuln-app/`](vuln-app/) target

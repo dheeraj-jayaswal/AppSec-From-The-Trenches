@@ -274,3 +274,9 @@ The `kid` parameter is present in many enterprise JWT implementations for key ro
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 
 </div>
+
+---
+
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/jwt-attacks/`](labs/jwt-attacks/)** — trusting the token's alg header (alg:none + RS→HS confusion) → server-pinned alg + correct key. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
