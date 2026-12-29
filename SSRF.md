@@ -475,3 +475,9 @@ An allowlist that checks the URL hostname against a whitelist before fetching is
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 
 </div>
+
+---
+
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/ssrf/`](labs/ssrf/)** — unvalidated server-side fetch reaches internal targets → allow-list + internal-range block. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
