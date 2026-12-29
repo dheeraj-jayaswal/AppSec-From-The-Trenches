@@ -78,6 +78,10 @@ def index():
         "<li>/download?file=  (path traversal — jailed)</li>"
         "<li>/api/users  (sensitive data exposure)</li>"
         "<li>/api/me  (JWT alg:none accepted)</li>"
+        "<li>/ping?host=  (command injection — confined)</li>"
+        "<li>/xml  (XXE — confined; POST XML)</li>"
+        "<li>/render?tpl=  (SSTI — confined)</li>"
+        "<li>/upload?file=  (unrestricted upload — detection only)</li>"
         "<li>/admin  (exposed admin)</li>"
         "<li>hidden: /backup, /api/users, /.hidden/config  (dir enum)</li>"
         "</ul>", mimetype="text/html")
@@ -156,6 +160,58 @@ def api_me():
         return jsonify({"accepted": False, "reason": "lab only verifies alg:none"})
     except Exception:
         return jsonify({"error": "send a JWT in Authorization: Bearer <token>"}), 400
+
+
+@app.route("/ping")
+def ping():
+    # BUG: command injection — CONFINED (simulated shell, no real execution) for host safety
+    host = request.args.get("host", "")
+    if ";" in host or "|" in host or "&" in host or "$(" in host or "`" in host:
+        injected = host.split(";", 1)[-1].strip() if ";" in host else host
+        return jsonify({"cmd": f"nslookup {host}", "injected_command_detected": injected,
+                        "note": f"lab: a real shell=True would RUN this ({CANARY}); confined here"})
+    return jsonify({"cmd": f"nslookup {host}", "output": f"resolving {host}"})
+
+
+@app.route("/xml", methods=["POST", "GET"])
+def xml_parse():
+    # BUG: XXE — CONFINED (external entities resolved only within the jailed sandbox)
+    data = request.get_data(as_text=True) or request.args.get("xml", "")
+    import re as _re
+    m = _re.search(r'<!ENTITY\s+(\w+)\s+SYSTEM\s+"file://([^"]+)"', data)
+    if m:
+        p = os.path.realpath(m.group(2))
+        if os.path.commonpath([os.path.realpath(_SANDBOX), p]) == os.path.realpath(_SANDBOX):
+            try:
+                return jsonify({"xxe": "external entity resolved (sandbox-jailed)", "content": open(p).read().strip()})
+            except OSError as e:
+                return jsonify({"error": str(e)})
+        return jsonify({"blocked": "entity path outside sandbox"})
+    return jsonify({"note": "POST XML with a DOCTYPE SYSTEM file:// entity to see XXE (sandbox-jailed)"})
+
+
+@app.route("/render")
+def render_tpl():
+    # BUG: SSTI — CONFINED (expression eval with NO builtins/os reachable)
+    tpl = request.args.get("tpl", "")
+    import re as _re
+    def _ev(m):
+        try:
+            return str(eval(m.group(1).strip(), {"__builtins__": {}}, {"config": {"secret": f"{CANARY}-config"}}))
+        except Exception as e:
+            return f"<err {e.__class__.__name__}>"
+    return Response(_re.sub(r"\{\{(.+?)\}\}", _ev, tpl), mimetype="text/html")
+
+
+@app.route("/upload", methods=["POST", "GET"])
+def upload():
+    # BUG: trusts client filename/extension (nothing is executed — detection only)
+    name = request.args.get("file") or (request.files and next(iter(request.files)) ) or "x.txt"
+    ext = os.path.splitext(str(name))[1].lower()
+    dangerous = ext in {".php", ".jsp", ".asp", ".aspx", ".phtml", ".sh", ".py"}
+    return jsonify({"filename": str(name), "accepted": True, "stored_under_webroot": True,
+                    "would_be_executable": dangerous,
+                    "note": f"lab: a dangerous ext is accepted into an executable path ({CANARY}); not executed"})
 
 
 @app.route("/admin")

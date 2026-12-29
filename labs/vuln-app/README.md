@@ -30,6 +30,10 @@ python3 app.py           # http://127.0.0.1:5000/
 | `/download?file=` | Path traversal (jailed) | [`../path-traversal/`](../path-traversal/) |
 | `/api/me` (Bearer JWT) | JWT `alg:none` accepted | [`../jwt-attacks/`](../jwt-attacks/) |
 | `/api/users` | Sensitive data exposure | [`../sensitive-data-exposure/`](../sensitive-data-exposure/) |
+| `/ping?host=` | OS command injection (confined) | [`../command-injection/`](../command-injection/) |
+| `/xml` (POST) | XXE (sandbox-jailed) | [`../xxe/`](../xxe/) |
+| `/render?tpl=` | SSTI (confined, no `os`) | [`../ssti/`](../ssti/) |
+| `/upload?file=` | Unrestricted file upload (detection-only) | [`../file-upload/`](../file-upload/) |
 | `/` responses, `/.hidden/config` | Missing headers, misconfig, verbose errors | [`../security-headers/`](../security-headers/), [`../security-misconfiguration/`](../security-misconfiguration/) |
 | login `Set-Cookie` | Insecure cookie flags | [`../cookie-security/`](../cookie-security/) |
 | `/backup`, `/.hidden/config`, `/api/users` | Hidden paths for enumeration | — |

@@ -30,7 +30,12 @@ anywhere and in CI.
 | [`security-misconfiguration/`](security-misconfiguration/) | [Security-Misconfiguration.md](../Security-Misconfiguration.md) | Debug/default-creds/stack-traces/dir-listing/exposed-admin/CORS → hardened baseline |
 | [`sensitive-data-exposure/`](sensitive-data-exposure/) | [Sensitive-Data-Exposure.md](../Sensitive-Data-Exposure.md) | PAN/hash/SSN/keys in responses+logs+errors → minimize/mask/redact/generic-errors |
 
-**✅ All 13 web vuln-class skill drills are in (13/13).**
+| [`command-injection/`](command-injection/) | [Command-Injection.md](../Command-Injection.md) | `shell=True` + concat → `; echo` runs → arg-list + `shell=False` + allow-list |
+| [`xxe/`](xxe/) | [XXE.md](../XXE.md) | External entity reads a server file → DOCTYPE/DTD disabled (defusedxml) |
+| [`ssti/`](ssti/) | [SSTI.md](../SSTI.md) | Input becomes template source, `{{expr}}` eval'd → input-as-escaped-data, no eval |
+| [`file-upload/`](file-upload/) | [File-Upload.md](../File-Upload.md) | Trusts client type, stores `shell.php` in webroot → allow-list + sniff + rename + no-exec |
+
+**✅ All 17 web vuln-class skill drills are in (17/17).**
 
 *(Tool & recon pages — nmap, Burp, sqlmap, ffuf, nikto, zap,
 Directory-Enumeration, Bug-Bounty-Recon — practise against the local [`vuln-app/`](vuln-app/) target
@@ -39,7 +44,7 @@ added in Phase 2 rather than a per-tool stand-in.)*
 ## Run every offline lab at once
 
 ```bash
-bash labs/run_all.sh      # runs all offline vulnerable_* + fixed_* (26 scripts), PASS/FAIL, non-zero exit on any error
+bash labs/run_all.sh      # runs all offline vulnerable_* + fixed_* (34 scripts), PASS/FAIL, non-zero exit on any error
 ```
 
 A GitHub Actions workflow ([`.github/workflows/labs.yml`](../.github/workflows/labs.yml)) runs the same
