@@ -595,6 +595,10 @@ public async Task<IActionResult> GetProfile(int id)
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/sensitive-data-exposure/`](labs/sensitive-data-exposure/)** — PAN/hash/SSN/API keys in responses, secrets in logs & errors → minimize + mask + redact + generic errors. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |
