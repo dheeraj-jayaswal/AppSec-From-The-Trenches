@@ -34,6 +34,7 @@ python3 app.py           # http://127.0.0.1:5000/
 | `/xml` (POST) | XXE (sandbox-jailed) | [`../xxe/`](../xxe/) |
 | `/render?tpl=` | SSTI (confined, no `os`) | [`../ssti/`](../ssti/) |
 | `/upload?file=` | Unrestricted file upload (detection-only) | [`../file-upload/`](../file-upload/) |
+| `/admin/delete?user=` | Broken access control (no role check) | [`../access-control/`](../access-control/) |
 | `/` responses, `/.hidden/config` | Missing headers, misconfig, verbose errors | [`../security-headers/`](../security-headers/), [`../security-misconfiguration/`](../security-misconfiguration/) |
 | login `Set-Cookie` | Insecure cookie flags | [`../cookie-security/`](../cookie-security/) |
 | `/backup`, `/.hidden/config`, `/api/users` | Hidden paths for enumeration | — |

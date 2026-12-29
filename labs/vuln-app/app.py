@@ -83,6 +83,7 @@ def index():
         "<li>/render?tpl=  (SSTI — confined)</li>"
         "<li>/upload?file=  (unrestricted upload — detection only)</li>"
         "<li>/admin  (exposed admin)</li>"
+        "<li>/admin/delete?user=  (broken access control — no role check)</li>"
         "<li>hidden: /backup, /api/users, /.hidden/config  (dir enum)</li>"
         "</ul>", mimetype="text/html")
 
@@ -217,6 +218,14 @@ def upload():
 @app.route("/admin")
 def admin():
     return Response(f"<h1>Admin</h1><p>default creds admin/admin · {CANARY}</p>", mimetype="text/html")
+
+
+@app.route("/admin/delete")
+def admin_delete():
+    # BUG: broken access control (function-level) — no role check; any caller reaches this admin action
+    target = request.args.get("user", "")
+    return jsonify({"action": f"deleted user {target}", "role_checked": False,
+                    "note": f"lab: admin-only function reachable by anyone (forced browsing) · {CANARY}"})
 
 
 @app.route("/backup")
