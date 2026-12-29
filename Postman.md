@@ -3,7 +3,7 @@
 > 🧪 **Local practice target:** spin up this repo's deliberately-vulnerable app at **[`labs/vuln-app/`](labs/vuln-app/)** (`pip install flask && python3 labs/vuln-app/app.py` → http://127.0.0.1:5000/) and practise the commands below against it — localhost only, dummy data, host-safe by design.
 
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** API Security — OWASP API Security Top 10
 >
@@ -385,7 +385,7 @@ Introspection gives the attacker the complete API schema — every query, mutati
 ---
 <div align="center">
 
-*Part of [AppSec From The Trenches](README.md) — Real notes from 6+ years of enterprise penetration testing.*
+*Part of [AppSec From The Trenches](README.md) — Real notes from 10+ years of enterprise penetration testing.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 

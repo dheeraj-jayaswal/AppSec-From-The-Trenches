@@ -1,6 +1,6 @@
 # Broken Access Control — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** OWASP **A01:2025 Broken Access Control** · **CWE:** CWE-862 / CWE-285 / CWE-639 *(named; verify before a report)*
 >

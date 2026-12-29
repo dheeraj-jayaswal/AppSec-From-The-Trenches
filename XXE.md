@@ -1,6 +1,6 @@
 # XML External Entity (XXE) — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Injection — OWASP A05:2025 · **CWE:** CWE-611 *(named; verify before a report)*
 >

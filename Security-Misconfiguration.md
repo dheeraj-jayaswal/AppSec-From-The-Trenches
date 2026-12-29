@@ -1,6 +1,6 @@
 # Security Misconfiguration — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Security Misconfiguration — OWASP A02:2025
 >
@@ -574,7 +574,7 @@ management.server.port=8081           # separate management port
 
 ---
 
-## 🧭 Key Takeaways From 6+ Years of Enterprise Testing
+## 🧭 Key Takeaways From 10+ Years of Enterprise Testing
 
 **1. The first 15 minutes of misconfiguration recon can hand you Critical findings.**
 Before I test a single injection point or authentication bypass, I run my standard misconfiguration probe list. In multiple engagements, this 15-minute sequence has returned Critical findings — credentials in a `.env` file, an Actuator endpoint leaking database passwords, a `.git/config` file exposing the internal repository URL. The vulnerability is already there before I start; I just need to look.
@@ -605,7 +605,7 @@ When a misconfiguration exposes credentials — a `.env` file, an Actuator env d
 
 <div align="center">
 
-*Part of [AppSec From The Trenches](README.md) — Real notes from 6+ years of enterprise penetration testing.*
+*Part of [AppSec From The Trenches](README.md) — Real notes from 10+ years of enterprise penetration testing.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 

@@ -3,7 +3,7 @@
 > 🧪 **Local practice target:** spin up this repo's deliberately-vulnerable app at **[`labs/vuln-app/`](labs/vuln-app/)** (`pip install flask && python3 labs/vuln-app/app.py` → http://127.0.0.1:5000/) and practise the commands below against it — localhost only, dummy data, host-safe by design.
 
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Reconnaissance Methodology — Enterprise Engagement Framework
 >
@@ -604,7 +604,7 @@ ANALYSIS (before testing begins):
 
 ---
 
-## 🧭 Key Takeaways From 6+ Years of Enterprise Testing
+## 🧭 Key Takeaways From 10+ Years of Enterprise Testing
 
 **1. Passive recon before active recon — always.**
 Passive sources (crt.sh, GitHub, Shodan, Google) leave no trace and often surface the most impactful findings. Multiple Critical findings in my career were discovered passively — credentials in GitHub commits, exposed Jenkins servers in certificate transparency, S3 bucket names in JS bundles. Start here before touching the target.
@@ -635,7 +635,7 @@ A professional report notes that /.git/ returned 404, that no GitHub leaks were 
 
 <div align="center">
 
-*Part of [AppSec From The Trenches](README.md) — Real notes from 6+ years of enterprise penetration testing.*
+*Part of [AppSec From The Trenches](README.md) — Real notes from 10+ years of enterprise penetration testing.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 

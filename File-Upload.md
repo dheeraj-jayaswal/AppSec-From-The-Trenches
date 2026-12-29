@@ -1,6 +1,6 @@
 # Unrestricted File Upload — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** OWASP A05:2025 (Injection-adjacent) / Insecure Design · **CWE:** CWE-434 *(named; verify before a report)*
 >

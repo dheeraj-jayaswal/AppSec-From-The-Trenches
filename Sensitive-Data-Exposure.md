@@ -1,6 +1,6 @@
 # Sensitive Data Exposure — Enterprise Penetration Testing Field Notes
 
-> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
+> **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 10+ Years Offensive Security
 >
 > **Category:** Cryptographic Failures & Data Exposure — OWASP A04:2025
 >
@@ -611,7 +611,7 @@ public async Task<IActionResult> GetProfile(int id)
 
 ---
 
-## 🧭 Key Takeaways From 6+ Years of Enterprise Testing
+## 🧭 Key Takeaways From 10+ Years of Enterprise Testing
 
 **1. API responses are the biggest source of data exposure in enterprise apps.**
 Developers build rich domain models in the backend and serialise them directly into API responses without thinking about what should and should not be visible. Always compare what the UI shows against what the raw JSON response contains. The gap is where the finding lives.
@@ -642,7 +642,7 @@ Data exposure on its own is high severity. Data exposure + IDOR = critical, beca
 
 <div align="center">
 
-*Part of [AppSec From The Trenches](README.md) — Real notes from 6+ years of enterprise penetration testing.*
+*Part of [AppSec From The Trenches](README.md) — Real notes from 10+ years of enterprise penetration testing.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dheeraj%20Kumar%20Jayaswal-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/dheerajkumarjayaswal)
 
