@@ -452,6 +452,10 @@ ois.setObjectInputFilter(info -> {
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/insecure-deserialization/`](labs/insecure-deserialization/)** — pickle.loads on untrusted input runs attacker-chosen callables → data-only JSON + HMAC verify-before-parse. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |

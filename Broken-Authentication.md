@@ -627,6 +627,10 @@ public class MfaRequiredMiddleware
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/broken-authentication/`](labs/broken-authentication/)** — unsalted MD5 + sequential sessions + no lockout + fixation → salted KDF + random rotating sessions + lockout. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |
