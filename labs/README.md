@@ -25,8 +25,14 @@ anywhere and in CI.
 | [`path-traversal/`](path-traversal/) | [Path-Traversal.md](../Path-Traversal.md) | `../` escapes the docs root → `realpath` + `commonpath` confinement |
 | [`insecure-deserialization/`](insecure-deserialization/) | [Insecure-Deserialization.md](../Insecure-Deserialization.md) | `pickle.loads` on untrusted input (non-weaponized) → data-only JSON + HMAC |
 | [`broken-authentication/`](broken-authentication/) | [Broken-Authentication.md](../Broken-Authentication.md) | MD5 + sequential sessions + no lockout + fixation → salted KDF + random + lockout |
+| [`cookie-security/`](cookie-security/) | [Cookie-Security.md](../Cookie-Security.md) | Missing HttpOnly/Secure/SameSite + broad scope → protective attrs + `__Host-` |
+| [`security-headers/`](security-headers/) | [Security-Headers.md](../Security-Headers.md) | Missing CSP/HSTS/nosniff/frame/referrer + version disclosure → set + suppress |
+| [`security-misconfiguration/`](security-misconfiguration/) | [Security-Misconfiguration.md](../Security-Misconfiguration.md) | Debug/default-creds/stack-traces/dir-listing/exposed-admin/CORS → hardened baseline |
+| [`sensitive-data-exposure/`](sensitive-data-exposure/) | [Sensitive-Data-Exposure.md](../Sensitive-Data-Exposure.md) | PAN/hash/SSN/keys in responses+logs+errors → minimize/mask/redact/generic-errors |
 
-*(More drills land as the rollout continues. Tool & recon pages — nmap, Burp, sqlmap, ffuf, nikto, zap,
+**✅ All 13 web vuln-class skill drills are in (13/13).**
+
+*(Tool & recon pages — nmap, Burp, sqlmap, ffuf, nikto, zap,
 Directory-Enumeration, Bug-Bounty-Recon — practise against the local [`vuln-app/`](vuln-app/) target
 added in Phase 2 rather than a per-tool stand-in.)*
 

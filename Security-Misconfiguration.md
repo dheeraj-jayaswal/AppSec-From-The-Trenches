@@ -559,6 +559,10 @@ management.server.port=8081           # separate management port
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/security-misconfiguration/`](labs/security-misconfiguration/)** — debug + default creds + stack traces + dir listing + exposed admin + CORS *+creds → hardened baseline. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |
