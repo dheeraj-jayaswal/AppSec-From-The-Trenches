@@ -518,6 +518,10 @@ builder.Services.ConfigureApplicationCookie(options => {
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/csrf/`](labs/csrf/)** — cookie-only state change → synchronizer token + SameSite. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |

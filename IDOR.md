@@ -490,6 +490,10 @@ public async Task<IActionResult> GetEmployee(int id)
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/idor/`](labs/idor/)** — object by id, no ownership → object-level authorization. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 | Platform | Resource | Focus Area |

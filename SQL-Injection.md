@@ -450,6 +450,10 @@ var report = context.Reports.Where(r => r.RefId == refId).FirstOrDefault();
 
 ---
 
+## 🧑‍💻 Hands-On — Runnable Lab (vulnerable → prove → fixed)
+
+> ▶ **Offline skill drill (pure-Python, no deps):** **[`labs/sql-injection/`](labs/sql-injection/)** — string-concat query (auth bypass + UNION theft) → parameterized. Dummy `CANARY-7F3A`, non-weaponized. Run the `vulnerable_*` then the `fixed_*`, then practise against the external labs below and the local `labs/vuln-app/` target.
+
 ## 🧪 Practice Labs
 
 Sharpen the manual skills before relying on tools:
