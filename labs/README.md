@@ -36,6 +36,31 @@ anywhere and in CI.
 Directory-Enumeration, Bug-Bounty-Recon — practise against the local [`vuln-app/`](vuln-app/) target
 added in Phase 2 rather than a per-tool stand-in.)*
 
+## Run every offline lab at once
+
+```bash
+bash labs/run_all.sh      # runs all offline vulnerable_* + fixed_* (26 scripts), PASS/FAIL, non-zero exit on any error
+```
+
+A GitHub Actions workflow ([`.github/workflows/labs.yml`](../.github/workflows/labs.yml)) runs the same
+harness on every push/PR touching `labs/`, so the drills never bit-rot. Pure Python 3 stdlib — no deps,
+no network. A lab dir with a `.skip_run_all` marker is skipped.
+
+## Live practice target — [`vuln-app/`](vuln-app/)
+
+A deliberately-vulnerable **local Flask app** (localhost only, dummy data, broken by design) that gives
+the **tool & recon** pages a real target — nmap, Burp, sqlmap, ffuf, nikto, nuclei, OWASP ZAP,
+curl/Postman, directory enumeration, recon. It mirrors the offline labs' vuln classes.
+
+```bash
+pip install flask && python3 labs/vuln-app/app.py      # http://127.0.0.1:5000/
+```
+
+**Host-safe:** the SSRF endpoint uses an in-process fake internal map (no real sockets) and the
+path-traversal endpoint is jailed to the app's own temp sandbox — running it can't pivot off your
+machine or read your real files. It needs Flask + a server, so it's **excluded from `run_all`/CI**
+(`.skip_run_all`). Full per-tool guide in its [README](vuln-app/README.md).
+
 ## Conventions
 
 - `vulnerable_*` demonstrates the flaw; `fixed_*` is the remediation; both run standalone.

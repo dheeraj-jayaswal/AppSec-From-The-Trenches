@@ -1,0 +1,27 @@
+name: labs
+
+# Runs the offline lab harness so the deliberately-vulnerable skill-drill samples never bit-rot.
+# Pure Python 3 stdlib — no deps, no network, no external services.
+# (labs/vuln-app/ is the local Flask practice target and is intentionally excluded — .skip_run_all.)
+
+on:
+  push:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  pull_request:
+    paths:
+      - "labs/**"
+      - ".github/workflows/labs.yml"
+  workflow_dispatch: {}
+
+jobs:
+  run-offline-labs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run all offline labs (vulnerable_* + fixed_*)
+        run: bash labs/run_all.sh
