@@ -1,5 +1,8 @@
 # Enterprise Web Application Reconnaissance Workflow
 
+> 🧪 **Local practice target:** spin up this repo's deliberately-vulnerable app at **[`labs/vuln-app/`](labs/vuln-app/)** (`pip install flask && python3 labs/vuln-app/app.py` → http://127.0.0.1:5000/) and practise the commands below against it — localhost only, dummy data, host-safe by design.
+
+
 > **Author:** Dheeraj Kumar Jayaswal — Senior Penetration Tester | 6+ Years Enterprise AppSec
 >
 > **Category:** Reconnaissance Methodology — Enterprise Engagement Framework
